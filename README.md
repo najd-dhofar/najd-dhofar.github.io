@@ -1,2 +1,3 @@
-# najd-dhofar.github.io
-Najd Dhofar - GitHub Pages site
+# نجد ظفار
+
+الموقع الرسمي لتطبيق نجد ظفار: https://najd-dhofar.github.io/
